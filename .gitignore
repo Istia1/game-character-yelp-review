@@ -1,0 +1,5 @@
+transcripts*.tar.gz
+.env
+*keypair*.json
+__pycache__/
+out/
